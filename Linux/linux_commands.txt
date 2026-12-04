@@ -1,0 +1,62 @@
+LINUX COMMANDS DOCUMENTATION
+============================
+
+1. pwd
+   Displays the current working directory.
+
+2. ls
+   Lists files and directories.
+
+3. mkdir
+   Creates a new directory.
+
+4. cd
+   Changes the current directory.
+
+5. touch
+   Creates an empty file.
+
+6. cp
+   Copies files and directories.
+
+7. mv
+   Moves or renames files.
+
+8. rm
+   Removes files or directories.
+
+9. cat
+   Displays file contents.
+
+10. grep
+    Searches for specific text in files.
+
+11. find
+    Searches for files and directories.
+
+12. chmod
+    Changes file permissions.
+
+13. df -h
+    Displays disk space usage.
+
+14. free -h
+    Displays memory usage.
+
+15. lscpu
+    Displays CPU information.
+
+16. whoami
+    Displays the current username.
+
+17. uname -a
+    Displays system information.
+
+18. date
+    Displays the current date and time.
+
+19. echo
+    Displays text in the terminal.
+
+20. history
+    Displays previously executed commands.
