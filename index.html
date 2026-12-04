@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vansh Sharma | Developer Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #1e293b;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 65px 10%;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            color: #38bdf8;
+        }
+
+        .hero h3 {
+            margin: 10px 0;
+            font-size: 23px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #cbd5e1;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 22px;
+            background: #38bdf8;
+            color: #0f172a;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        h2.section-title {
+            color: #38bdf8;
+            margin-bottom: 25px;
+            font-size: 30px;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 22px;
+            border-radius: 10px;
+            border: 1px solid #334155;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+        }
+
+        .card a {
+            color: #38bdf8;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 9px;
+        }
+
+        .contact a {
+            color: #38bdf8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1e293b;
+            color: #cbd5e1;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                gap: 12px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Vansh Sharma</h2>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#progress">Progress</a>
+            <a href="#roadmap">Roadmap</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Hello, I'm Vansh Sharma</h1>
+        <h3>B.Tech CSE Student | Aspiring Software Developer</h3>
+
+        <p>
+            I am a first-year Computer Science Engineering student at
+            K.R. Mangalam University, Gurugram. I am learning Python,
+            web development, Linux and GitHub. I enjoy building projects
+            and improving my programming skills.
+        </p>
+
+        <a href="#projects" class="btn">View My Projects</a>
+    </section>
+
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+
+        <p>
+            I am pursuing B.Tech in Computer Science and Engineering
+            (Core) at K.R. Mangalam University. My current focus is on
+            programming fundamentals, problem-solving and web development.
+            My long-term goal is to become a skilled software developer
+            and build useful applications.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title">Technical Skills</h2>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>Programming</h3>
+                <p>Python – Beginner</p>
+            </div>
+
+            <div class="card">
+                <h3>Web Development</h3>
+                <p>HTML, CSS and JavaScript – Learning</p>
+            </div>
+
+            <div class="card">
+                <h3>Tools</h3>
+                <p>Linux, Bash, Git and GitHub – Beginner</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 class="section-title">Featured Projects</h2>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>Developer Portfolio</h3>
+                <p>
+                    My personal portfolio website to showcase my skills,
+                    learning progress and projects.
+                </p>
+                <a href="https://github.com/vansh282/developer-portfolio"
+                   target="_blank">View Repository</a>
+            </div>
+
+            <div class="card">
+                <h3>Learnito</h3>
+                <p>
+                    A learning website project created to explore
+                    web development and educational content.
+                </p>
+                <a href="https://github.com/vansh282/capstone-VanshSharma-lwebdev"
+                   target="_blank">View Repository</a>
+            </div>
+
+            <div class="card">
+                <h3>Prompt Quizzer</h3>
+                <p>
+                    A project focused on quizzes and learning through
+                    prompts.
+                </p>
+                <a href="https://github.com/vansh282/Prompt-Quizzer"
+                   target="_blank">View Repository</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="progress">
+        <h2 class="section-title">Learning Progress</h2>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>HackerRank</h3>
+                <p>Practised Python basics and completed the Python Basic Skill Test.</p>
+            </div>
+
+            <div class="card">
+                <h3>LeetCode</h3>
+                <p>Solved Two Sum and Palindrome Number using Python 3.</p>
+            </div>
+
+            <div class="card">
+                <h3>freeCodeCamp</h3>
+                <p>Completed Cat Photo App and Cafe Menu exercises.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="roadmap">
+        <h2 class="section-title">Learning Roadmap</h2>
+
+        <ul>
+            <li><strong>Semester 1:</strong> Python, HTML, CSS, JavaScript and Git basics.</li>
+            <li><strong>Semester 2:</strong> OOP, DSA and SQL fundamentals.</li>
+            <li><strong>Semester 3:</strong> React, backend development and APIs.</li>
+            <li><strong>Semester 4:</strong> Software engineering, testing and deployment.</li>
+            <li><strong>Semester 5:</strong> Advanced development and internship preparation.</li>
+            <li><strong>Semester 6:</strong> Interview preparation and career development.</li>
+        </ul>
+
+        <p>
+            These are my planned learning goals for the next semesters.
+        </p>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 class="section-title">Contact Me</h2>
+
+        <p>Email:
+            <a href="mailto:vanshsharma.spsa@gmail.com">
+                vanshsharma.spsa@gmail.com
+            </a>
+        </p>
+
+        <p>GitHub:
+            <a href="https://github.com/vansh282" target="_blank">
+                github.com/vansh282
+            </a>
+        </p>
+
+        <p>LinkedIn:
+            <a href="https://www.linkedin.com/in/vansh-sharma/"
+               target="_blank">My LinkedIn Profile</a>
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Vansh Sharma | Developer Portfolio</p>
+    </footer>
+
+</body>
+</html>
